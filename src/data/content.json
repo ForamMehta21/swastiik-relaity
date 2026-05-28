@@ -1,0 +1,269 @@
+{
+  "brand": {
+    "name": "Swastiik Realty",
+    "tagline": "Crafting Trusted Homes Across Ahmedabad",
+    "shortTagline": "Homes Built on Trust",
+    "logoText": "Swastiik",
+    "phone": "+91 98XXXXXX00",
+    "whatsapp": "919800000000",
+    "email": "info@swastiikrealty.com",
+    "address": "Swastiik Realty, Near SG Highway, Ahmedabad, Gujarat 380015",
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672.0!2d72.5714!3d23.0225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sAhmedabad!5e0!3m2!1sen!2sin!4v1700000000000",
+    "social": {
+      "instagram": "#",
+      "facebook": "#",
+      "youtube": "#"
+    }
+  },
+  "nav": [
+    { "label": "Home", "to": "/" },
+    { "label": "Projects", "to": "/projects" },
+    { "label": "About Us", "to": "/about" },
+    { "label": "Gallery", "to": "/gallery" },
+    { "label": "Contact", "to": "/contact" }
+  ],
+  "home": {
+    "hero": {
+      "eyebrow": "Since 2005 · Ahmedabad",
+      "title": "Homes that feel like a blessing.",
+      "subtitle": "8 thoughtfully crafted residential & commercial schemes across Ahmedabad — each one built on transparency, timely possession and timeless design.",
+      "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1600&q=80",
+      "ctaPrimary": { "label": "View Projects", "to": "/projects" },
+      "ctaSecondary": { "label": "Contact Us", "to": "/contact" }
+    },
+    "stats": [
+      { "value": "8", "label": "Schemes Delivered & Ongoing" },
+      { "value": "500+", "label": "Happy Families" },
+      { "value": "20+", "label": "Years of Trust" },
+      { "value": "100%", "label": "RERA Registered" }
+    ],
+    "intro": {
+      "eyebrow": "Welcome to Swastiik",
+      "title": "Where Ahmedabad finds its address.",
+      "body": "From quiet residential apartments to thriving commercial hubs, every Swastiik Realty project is shaped by quality construction, prime locations and the families who call them home."
+    },
+    "trustElements": [
+      { "icon": "ShieldCheck", "title": "RERA Registered", "desc": "Every scheme is fully RERA compliant for complete legal trust." },
+      { "icon": "Calendar", "title": "20+ Years of Experience", "desc": "Two decades of building Ahmedabad’s skyline." },
+      { "icon": "Building2", "title": "8 Completed & Ongoing", "desc": "A growing portfolio of premium addresses." },
+      { "icon": "Users", "title": "500+ Happy Families", "desc": "Homeowners who placed their trust in us." },
+      { "icon": "MapPin", "title": "Prime Locations", "desc": "Strategic neighbourhoods across Ahmedabad." },
+      { "icon": "Clock", "title": "Timely Possession", "desc": "We hand over homes when we promise to." }
+    ]
+  },
+  "projects": [
+    {
+      "slug": "scarlet-repose",
+      "name": "Scarlet Repose",
+      "tagline": "Premium residential living",
+      "location": "Ahmedabad",
+      "type": "Residential",
+      "status": "Ongoing",
+      "configurations": ["3 BHK", "4 BHK"],
+      "priceRange": "Contact for Pricing",
+      "rera": "PR/GJ/AHMEDABAD/XXXXX",
+      "image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "highlights": ["Landscaped gardens", "Clubhouse", "Covered parking", "24x7 security"]
+    },
+    {
+      "slug": "scarlet-homes",
+      "name": "Scarlet Homes",
+      "tagline": "Comfortable family living",
+      "location": "Ahmedabad",
+      "type": "Residential",
+      "status": "Ready to Move",
+      "configurations": ["2 BHK", "3 BHK"],
+      "priceRange": "Contact for Pricing",
+      "rera": "PR/GJ/AHMEDABAD/XXXXX",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "highlights": ["Vastu-compliant homes", "Children's play area", "Power backup"]
+    },
+    {
+      "slug": "scarlet-business-hub",
+      "name": "Scarlet Business Hub",
+      "tagline": "A landmark commercial address",
+      "location": "Ahmedabad",
+      "type": "Commercial",
+      "status": "Ongoing",
+      "configurations": ["Shops", "Offices"],
+      "priceRange": "Contact for Pricing",
+      "rera": "PR/GJ/AHMEDABAD/XXXXX",
+      "image": "https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "highlights": ["High street visibility", "Ample parking", "Modern facade"]
+    },
+    {
+      "slug": "kesariaji-flats",
+      "name": "Kesariaji Flats",
+      "tagline": "Affordable homes, premium quality",
+      "location": "Ahmedabad",
+      "type": "Residential",
+      "status": "Completed",
+      "configurations": ["2 BHK", "3 BHK"],
+      "priceRange": "Contact for Pricing",
+      "rera": "PR/GJ/AHMEDABAD/XXXXX",
+      "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1505873242700-f289a29e1e0f?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "highlights": ["Spacious balconies", "Lift access", "Visitor parking"]
+    },
+    {
+      "slug": "vimal-apartments",
+      "name": "Vimal Apartments",
+      "tagline": "Modern living, classic values",
+      "location": "Ahmedabad",
+      "type": "Residential",
+      "status": "Completed",
+      "configurations": ["2 BHK", "3 BHK"],
+      "priceRange": "Contact for Pricing",
+      "rera": "PR/GJ/AHMEDABAD/XXXXX",
+      "image": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "highlights": ["Wide internal roads", "Borewell + corporation water", "Compound security"]
+    },
+    {
+      "slug": "amarjyot-apartment",
+      "name": "Amarjyot Apartment",
+      "tagline": "A cherished residential address",
+      "location": "Ahmedabad",
+      "type": "Residential",
+      "status": "Completed",
+      "configurations": ["2 BHK", "3 BHK"],
+      "priceRange": "Contact for Pricing",
+      "rera": "PR/GJ/AHMEDABAD/XXXXX",
+      "image": "https://images.unsplash.com/photo-1565182999561-18d7dc61c393?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1600573472556-e636c2acda88?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "highlights": ["Centrally located", "Quality construction", "Excellent ventilation"]
+    },
+    {
+      "slug": "hiren-apartment",
+      "name": "Hiren Apartment",
+      "tagline": "Compact, comfortable, complete",
+      "location": "Ahmedabad",
+      "type": "Residential",
+      "status": "Completed",
+      "configurations": ["2 BHK"],
+      "priceRange": "Contact for Pricing",
+      "rera": "PR/GJ/AHMEDABAD/XXXXX",
+      "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "highlights": ["Family-friendly society", "Daily essentials nearby", "Well-ventilated rooms"]
+    },
+    {
+      "slug": "julee-flats",
+      "name": "Julee Flats",
+      "tagline": "Where comfort meets value",
+      "location": "Ahmedabad",
+      "type": "Residential",
+      "status": "Completed",
+      "configurations": ["1 BHK", "2 BHK"],
+      "priceRange": "Contact for Pricing",
+      "rera": "PR/GJ/AHMEDABAD/XXXXX",
+      "image": "https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "highlights": ["Affordable pricing", "Well-connected location", "Quality finishes"]
+    }
+  ],
+  "about": {
+    "eyebrow": "Our Story",
+    "title": "Built on trust. Driven by detail.",
+    "body": "Swastiik Realty was founded with a simple belief — a home is more than four walls. For over two decades, we have been crafting residential and commercial spaces across Ahmedabad with a focus on transparent dealings, premium construction quality and timely possession. Every brick we lay carries the trust of the families who chose us.",
+    "founder": {
+      "name": "Founder, Swastiik Realty",
+      "role": "Chairman & Managing Director",
+      "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80",
+      "quote": "We don't just build buildings — we build relationships that last generations."
+    },
+    "values": [
+      { "title": "Transparency", "desc": "Clear pricing, clear paperwork, no hidden surprises." },
+      { "title": "Quality", "desc": "Premium materials and trusted contractors on every project." },
+      { "title": "Timely Possession", "desc": "We respect your time and your investment." },
+      { "title": "Customer First", "desc": "Long after handover, our relationship continues." }
+    ],
+    "milestones": [
+      { "year": "2005", "text": "Swastiik Realty founded in Ahmedabad" },
+      { "year": "2010", "text": "Delivered first residential scheme" },
+      { "year": "2017", "text": "Expanded into commercial development" },
+      { "year": "2024", "text": "8 schemes across Ahmedabad — and growing" }
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "Swastiik Realty made our home-buying journey smooth and stress-free. The construction quality and timely possession exceeded our expectations.",
+      "name": "Mehul Patel",
+      "project": "Scarlet Homes"
+    },
+    {
+      "quote": "From paperwork to possession — everything was transparent. Our family is truly happy in our new home.",
+      "name": "Priya Shah",
+      "project": "Kesariaji Flats"
+    },
+    {
+      "quote": "The team was always available to answer our questions. The finishing quality is excellent.",
+      "name": "Rohit Desai",
+      "project": "Vimal Apartments"
+    },
+    {
+      "quote": "Our shop in Scarlet Business Hub gets great footfall. A genuinely well-planned commercial project.",
+      "name": "Anjali Mehta",
+      "project": "Scarlet Business Hub"
+    }
+  ],
+  "gallery": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1505873242700-f289a29e1e0f?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80"
+  ],
+  "contact": {
+    "eyebrow": "Get in Touch",
+    "title": "Let's find your next address.",
+    "body": "Tell us a little about what you're looking for. Our team will reach out within 24 hours.",
+    "projectsList": [
+      "Scarlet Repose",
+      "Scarlet Homes",
+      "Scarlet Business Hub",
+      "Kesariaji Flats",
+      "Vimal Apartments",
+      "Amarjyot Apartment",
+      "Hiren Apartment",
+      "Julee Flats",
+      "General Inquiry"
+    ]
+  },
+  "footer": {
+    "tagline": "Building Ahmedabad's most trusted addresses since 2005.",
+    "quickLinks": [
+      { "label": "Home", "to": "/" },
+      { "label": "Projects", "to": "/projects" },
+      { "label": "About Us", "to": "/about" },
+      { "label": "Gallery", "to": "/gallery" },
+      { "label": "Contact", "to": "/contact" }
+    ],
+    "rera": "All projects RERA registered with Government of Gujarat.",
+    "copyright": "© 2025 Swastiik Realty. All rights reserved."
+  }
+}

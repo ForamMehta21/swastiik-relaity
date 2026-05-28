@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-cream text-charcoal font-sans antialiased;
+  }
+  h1, h2, h3, h4 { @apply font-serif; }
+}
+
+@layer components {
+  .container-px { @apply px-5 sm:px-8 lg:px-16; }
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-forest text-cream px-6 py-3 rounded-full font-medium hover:bg-forest-dark transition shadow-soft;
+  }
+  .btn-gold {
+    @apply inline-flex items-center gap-2 bg-gold text-charcoal px-6 py-3 rounded-full font-medium hover:bg-gold-dark hover:text-cream transition;
+  }
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border border-forest text-forest px-6 py-3 rounded-full font-medium hover:bg-forest hover:text-cream transition;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full;
+  }
+  .section-title {
+    @apply text-3xl sm:text-4xl lg:text-5xl text-forest leading-tight;
+  }
+  .eyebrow {
+    @apply inline-block text-gold-dark uppercase tracking-[0.2em] text-xs font-semibold mb-3;
+  }
+}
