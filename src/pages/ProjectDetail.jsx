@@ -38,9 +38,15 @@ export default function ProjectDetail() {
         <div className="lg:col-span-2 space-y-10">
           <div>
             <h2 className="text-2xl font-serif text-forest mb-3">Overview</h2>
+            {p.area && (
+              <p className="flex items-start gap-2 text-charcoal/75 mb-3">
+                <MapPin size={16} className="text-gold-dark mt-0.5 shrink-0" />
+                <span>{p.area}</span>
+              </p>
+            )}
             <p className="text-charcoal/75 leading-relaxed">
               {p.name} is a {p.type.toLowerCase()} scheme located in {p.location}.
-              Available configurations include {p.configurations.join(', ')}. Built with quality materials, transparent paperwork and the Swastiik commitment to timely possession.
+              Available configurations: {p.configurations.join(', ')}{p.sizeRange ? ` · ${p.sizeRange}` : ''}. Built with quality materials, transparent paperwork and the Swastiik commitment to timely possession.
             </p>
           </div>
 
@@ -75,6 +81,7 @@ export default function ProjectDetail() {
               <Row label="Type" value={p.type} />
               <Row label="Status" value={p.status} />
               <Row label="Configurations" value={p.configurations.join(', ')} />
+              {p.sizeRange && <Row label="Size" value={p.sizeRange} />}
               <Row label="Price" value={p.priceRange} />
               <Row label="RERA No." value={<span className="text-xs">{p.rera}</span>} />
             </div>

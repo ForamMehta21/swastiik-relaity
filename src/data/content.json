@@ -4,11 +4,11 @@
     "tagline": "Crafting Trusted Homes Across Ahmedabad",
     "shortTagline": "Homes Built on Trust",
     "logoText": "Swastiik",
-    "phone": "+91 98XXXXXX00",
-    "whatsapp": "919800000000",
-    "email": "info@swastiikrealty.com",
-    "address": "Swastiik Realty, Near SG Highway, Ahmedabad, Gujarat 380015",
-    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672.0!2d72.5714!3d23.0225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sAhmedabad!5e0!3m2!1sen!2sin!4v1700000000000",
+    "phone": "+91 99090 20205",
+    "whatsapp": "919909020205",
+    "email": "swastiirealty@gmail.com",
+    "address": "Swastiik Realty, Paldi, Ahmedabad, Gujarat 380 007",
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672.3!2d72.5640!3d23.0170!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e858e9f14552b%3A0xc7e1b8b57f8e5e89!2sPaldi%2C%20Ahmedabad%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1700000000000",
     "social": {
       "instagram": "#",
       "facebook": "#",
@@ -55,11 +55,13 @@
     {
       "slug": "scarlet-repose",
       "name": "Scarlet Repose",
-      "tagline": "Premium residential living",
-      "location": "Ahmedabad",
+      "tagline": "Fine Living Concept. Modern Architecture.",
+      "location": "Paldi, Ahmedabad",
+      "area": "4, Prabhat Society, B/h Sumeru Tower, Opp. Karnavati Nagarkha Bazar, Suvidha Cross Road, Paldi, Ahmedabad - 380 007",
       "type": "Residential",
-      "status": "Ongoing",
-      "configurations": ["3 BHK", "4 BHK"],
+      "status": "Completed",
+      "configurations": ["3 BHK"],
+      "sizeRange": "101–104 Sq. Mtr. (carpet + wall)",
       "priceRange": "Contact for Pricing",
       "rera": "PR/GJ/AHMEDABAD/XXXXX",
       "image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1200&q=80",
@@ -67,125 +69,140 @@
         "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
         "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
       ],
-      "highlights": ["Landscaped gardens", "Clubhouse", "Covered parking", "24x7 security"]
+      "highlights": ["Attractive gate & elegant foyer", "Automatic lift", "CCTV in common areas", "Allotted parking on ground floor", "Society private bore well", "24 hrs water supply", "24 hrs security"]
     },
     {
       "slug": "scarlet-homes",
       "name": "Scarlet Homes",
-      "tagline": "Comfortable family living",
-      "location": "Ahmedabad",
+      "tagline": "Fine Living Concept. Modern Architecture.",
+      "location": "Paldi, Ahmedabad",
+      "area": "2, Rajnagar Society, B/s Jigar Flate, Rajnagar Char Rasta, B/h NID, Paldi, Ahmedabad",
       "type": "Residential",
-      "status": "Ready to Move",
-      "configurations": ["2 BHK", "3 BHK"],
+      "status": "Ongoing",
+      "configurations": ["3 BHK"],
+      "sizeRange": "160 Sq. Yard (approx.) — 4 units per floor, G+7",
       "priceRange": "Contact for Pricing",
-      "rera": "PR/GJ/AHMEDABAD/XXXXX",
+      "rera": "PR/GJ/AHMEDABAD/CITY/AA01/AA03085",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
       "gallery": [
-        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80"
+        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80"
       ],
-      "highlights": ["Vastu-compliant homes", "Children's play area", "Power backup"]
+      "highlights": ["Blissful natural light & ventilation", "Terrace garden & open area", "Basement + ground floor allocated parking (28 cars)", "Prime location — near NID, Paldi", "Lift on every floor", "24x7 security"]
     },
     {
       "slug": "scarlet-business-hub",
       "name": "Scarlet Business Hub",
-      "tagline": "A landmark commercial address",
-      "location": "Ahmedabad",
+      "tagline": "An address that defines you and your outlook.",
+      "location": "Fatehpura, Paldi, Ahmedabad",
+      "area": "Opp. Ankur School, Fatehpura, Nr. Mahalaxmi Cross Road, Paldi, Ahmedabad 380 007",
       "type": "Commercial",
       "status": "Ongoing",
-      "configurations": ["Shops", "Offices"],
+      "configurations": ["Retail Shops", "Office Spaces"],
+      "sizeRange": "Shops from 740 sq.ft. — Office spaces on upper floors",
       "priceRange": "Contact for Pricing",
       "rera": "PR/GJ/AHMEDABAD/XXXXX",
       "image": "https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=1200&q=80",
       "gallery": [
         "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
       ],
-      "highlights": ["High street visibility", "Ample parking", "Modern facade"]
+      "highlights": ["Retail space on ground floor", "Office space on upper floors", "15.24 MT wide T.P.S. road frontage", "37.31 MT wide T.P.S. road access", "Iconic modern facade", "High footfall commercial location", "Ample open parking"]
     },
     {
       "slug": "kesariaji-flats",
-      "name": "Kesariaji Flats",
-      "tagline": "Affordable homes, premium quality",
+      "name": "Kesariyaji Flats",
+      "tagline": "A premium residential address in Ahmedabad",
       "location": "Ahmedabad",
+      "area": "Ahmedabad",
       "type": "Residential",
       "status": "Completed",
-      "configurations": ["2 BHK", "3 BHK"],
+      "configurations": ["3 BHK"],
+      "sizeRange": "Contact for details",
       "priceRange": "Contact for Pricing",
       "rera": "PR/GJ/AHMEDABAD/XXXXX",
       "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
       "gallery": [
         "https://images.unsplash.com/photo-1505873242700-f289a29e1e0f?auto=format&fit=crop&w=1200&q=80"
       ],
-      "highlights": ["Spacious balconies", "Lift access", "Visitor parking"]
+      "highlights": ["Basement & ground floor parking", "Two lifts", "Spacious balconies", "Quality RCC frame structure", "Society bore well", "24x7 security"]
     },
     {
       "slug": "vimal-apartments",
       "name": "Vimal Apartments",
-      "tagline": "Modern living, classic values",
-      "location": "Ahmedabad",
+      "tagline": "Modern living crafted with classic values",
+      "location": "Paldi, Ahmedabad",
+      "area": "Near Garnavati Nagarpalika Bazar, Paldi, Ahmedabad",
       "type": "Residential",
       "status": "Completed",
-      "configurations": ["2 BHK", "3 BHK"],
+      "configurations": ["3 BHK"],
+      "sizeRange": "Contact for details",
       "priceRange": "Contact for Pricing",
       "rera": "PR/GJ/AHMEDABAD/XXXXX",
       "image": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1200&q=80",
       "gallery": [
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80"
       ],
-      "highlights": ["Wide internal roads", "Borewell + corporation water", "Compound security"]
+      "highlights": ["Open landscaped compound", "Allotted parking per flat", "Quality vitrified tile flooring", "Granite kitchen platform", "3-phase concealed copper wiring", "Society bore well & 24-hr water supply"]
     },
     {
       "slug": "amarjyot-apartment",
-      "name": "Amarjyot Apartment",
-      "tagline": "A cherished residential address",
-      "location": "Ahmedabad",
+      "name": "Amarjyot Apartments",
+      "tagline": "A cherished residential address in Naranpura",
+      "location": "Satadhar, Naranpura, Ahmedabad",
+      "area": "Nr. Arab, Satadhar, Naranpura, Ahmedabad 380 063",
       "type": "Residential",
       "status": "Completed",
-      "configurations": ["2 BHK", "3 BHK"],
+      "configurations": ["3 BHK"],
+      "sizeRange": "Contact for details",
       "priceRange": "Contact for Pricing",
       "rera": "PR/GJ/AHMEDABAD/XXXXX",
       "image": "https://images.unsplash.com/photo-1565182999561-18d7dc61c393?auto=format&fit=crop&w=1200&q=80",
       "gallery": [
         "https://images.unsplash.com/photo-1600573472556-e636c2acda88?auto=format&fit=crop&w=1200&q=80"
       ],
-      "highlights": ["Centrally located", "Quality construction", "Excellent ventilation"]
+      "highlights": ["RCC frame structure with best materials", "Premium vitrified tile flooring", "Granite kitchen with S.S. sink", "CPVC/UPVC plumbing", "3-phase copper wiring with ELCB/MCB", "Allotted car parking", "Society bore well"]
     },
     {
       "slug": "hiren-apartment",
-      "name": "Hiren Apartment",
-      "tagline": "Compact, comfortable, complete",
-      "location": "Ahmedabad",
+      "name": "Hiren Apartments",
+      "tagline": "3 BHK Exclusive Apartments in Vasna",
+      "location": "Vasna, Ahmedabad",
+      "area": "Opp. LIC Office, Nr. Muthoot Finance, Jivraj Mehta Hospital to Vasna Bus Stand Road, Vasna, Ahmedabad",
       "type": "Residential",
       "status": "Completed",
-      "configurations": ["2 BHK"],
+      "configurations": ["3 BHK"],
+      "sizeRange": "Contact for details",
       "priceRange": "Contact for Pricing",
       "rera": "PR/GJ/AHMEDABAD/XXXXX",
       "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80",
       "gallery": [
         "https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=1200&q=80"
       ],
-      "highlights": ["Family-friendly society", "Daily essentials nearby", "Well-ventilated rooms"]
+      "highlights": ["Basement + ground floor parking", "Exclusive 3 BHK configurations", "Prime Vasna location", "Near Jivraj Mehta Hospital", "Lift access", "Natural light & ventilation in every room"]
     },
     {
       "slug": "julee-flats",
-      "name": "Julee Flats",
-      "tagline": "Where comfort meets value",
-      "location": "Ahmedabad",
+      "name": "Julee Flat",
+      "tagline": "3 BHK Exclusive Apartments in Paldi",
+      "location": "Paldi, Ahmedabad",
+      "area": "Opp. Jain Supper Bazar, Shantivan, Paldi, Ahmedabad",
       "type": "Residential",
       "status": "Completed",
-      "configurations": ["1 BHK", "2 BHK"],
+      "configurations": ["3 BHK"],
+      "sizeRange": "Contact for details",
       "priceRange": "Contact for Pricing",
       "rera": "PR/GJ/AHMEDABAD/XXXXX",
       "image": "https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=1200&q=80",
       "gallery": [
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80"
       ],
-      "highlights": ["Affordable pricing", "Well-connected location", "Quality finishes"]
+      "highlights": ["Premium vitrified tile flooring", "Granite kitchen with S.S. sink & stone rack", "Water purifier, gas line, microwave points", "CPVC/UPVC plumbing, PVC drainage", "3-phase copper wiring with ELCB/MCB", "500-ft bore well for 24-hr water supply", "Rechargeable bore well"]
     }
   ],
   "about": {
     "eyebrow": "Our Story",
     "title": "Built on trust. Driven by detail.",
-    "body": "Swastiik Realty was founded with a simple belief — a home is more than four walls. For over two decades, we have been crafting residential and commercial spaces across Ahmedabad with a focus on transparent dealings, premium construction quality and timely possession. Every brick we lay carries the trust of the families who chose us.",
+    "body": "Swastiik Realty (also known as Swastik Homes) was founded with a simple belief — a home is more than four walls. Focused entirely on Ahmedabad, we have delivered residential and commercial schemes across Paldi, Vasna, Naranpura and Fatehpura — always with transparent dealings, premium construction quality and timely possession. Every brick we lay carries the trust of the families who chose us.",
     "founder": {
       "name": "Founder, Swastiik Realty",
       "role": "Chairman & Managing Director",
@@ -243,14 +260,14 @@
     "title": "Let's find your next address.",
     "body": "Tell us a little about what you're looking for. Our team will reach out within 24 hours.",
     "projectsList": [
-      "Scarlet Repose",
-      "Scarlet Homes",
-      "Scarlet Business Hub",
-      "Kesariaji Flats",
-      "Vimal Apartments",
-      "Amarjyot Apartment",
-      "Hiren Apartment",
-      "Julee Flats",
+      "Scarlet Repose (Paldi)",
+      "Scarlet Homes (Paldi)",
+      "Scarlet Business Hub (Fatehpura, Paldi)",
+      "Kesariyaji Flats",
+      "Vimal Apartments (Paldi)",
+      "Amarjyot Apartments (Naranpura)",
+      "Hiren Apartments (Vasna)",
+      "Julee Flat (Paldi)",
       "General Inquiry"
     ]
   },
